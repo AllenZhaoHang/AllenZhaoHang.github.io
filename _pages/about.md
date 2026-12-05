@@ -26,7 +26,7 @@ My research interests include:
 - Multi-Agent Decision-Making
 
 # 🔥 News
-- *2026.12*: 🎉 One paper accepted to *AAAI 2027* ! See you in Montreal, Canada in Feb 2027!
+- *2026.12*: 🎉 One paper accepted to **AAAI 2027! See you in Montreal, Canada in Feb 2027!**
 - *2026.05*: 🎉 One paper accepted to **CAIS '26: Proceedings of the ACM Conference on AI and Agentic Systems**.
 - *2026.04*: 📝 Submitted a paper to the **2nd Workshop on Foundation Models Meet Embodied Agents @ CVPR 2026**.
 - *2026.04*: 🎉 One paper accepted to **ACL 2026 Student Research Workshop (SRW)**.
@@ -81,14 +81,14 @@ An episodic memory framework enabling LLM-based agents to extract safety constra
 
 # 💻 Industry Experience
 
-- *2026 Summer (Incoming)* &nbsp; **SDE Intern**, [NVIDIA](https://www.nvidia.com), Santa Clara, CA
+- *2026.05 - 2026.09* &nbsp; **SDE Intern**, [NVIDIA](https://www.nvidia.com), Santa Clara, CA
 - *2025.08 – 2025.12* &nbsp; **Backend Engineer**, [PayPal HQ](https://www.paypal.com), San Jose, CA
 - *2024.08 – 2024.12* &nbsp; **Full Stack Engineer Intern**, Schlumberger, Beijing
 - *2021.08 – 2023.08* &nbsp; **Software Engineer**, PayPal, Beijing
 
 # 📖 Education
 
-- *2023.09 – 2026.08* &nbsp; **MS in Computer Science**, Northeastern University (GPA: 3.9/4.0)
+- *2023.09 – 2026.12* &nbsp; **MS in Computer Science**, Northeastern University (GPA: 3.9/4.0)
 - &nbsp; **BS in Computer Science**, Tianjin University (GPA: 4.0/4.0)
 - &nbsp; **BS in Material Physics**, Anhui University
 
