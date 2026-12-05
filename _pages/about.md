@@ -12,7 +12,7 @@ redirect_from:
 
 Hi! I'm **Hang Zhao (赵航)**, an MS student in Computer Science at
 [Northeastern University's Khoury College](https://www.khoury.northeastern.edu/) (GPA: 3.9/4.0).
-My research focuses on **Robotics**, **Computer Vision**, **Video Understanding**, **Machine Learning/ Deep Learning/ Reinforcement learning**, and **Embodied AI** —
+My research focuses on **NLP**, **Robotics**, **Computer Vision**, **Video Understanding**, **Machine Learning/ Deep Learning/ Reinforcement learning**, and **Embodied AI** —
 particularly how robots can perceive, reason, and act safely in unstructured environments.
 
 I have four workshop publications at CVPR, ICLR, and ACL, and serve as a reviewer for
@@ -20,6 +20,7 @@ multiple AI/CV workshops including ICLR, ACL, and CVPR. I am actively seeking **
 robotics, computer vision, and embodied AI.
 
 My research interests include:
+- Natural Language Processing
 - Robot Manipulation, Motion Planning, and Safe Autonomy
 - Video Understanding and Egocentric Perception
 - Foundation Models for Embodied AI
