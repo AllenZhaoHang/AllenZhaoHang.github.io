@@ -28,7 +28,7 @@ My research interests include:
 
 # 🔥 News
 - *2026.12*: 🎉 One paper accepted to **AAAI 2027! See you in Montreal, Canada in Feb 2027!**
-- *2026.12* : 🎉 One paper accepted to **NeurIPS 2026 Workshop on Physical World Model!**
+- *2026.12*: 🎉 One paper accepted to **NeurIPS 2026 Workshop on Physical World Model!**
 - *2026.05*: 🎉 One paper accepted to **CAIS '26: Proceedings of the ACM Conference on AI and Agentic Systems**.
 - *2026.04*: 📝 Submitted a paper to the **2nd Workshop on Foundation Models Meet Embodied Agents @ CVPR 2026**.
 - *2026.04*: 🎉 One paper accepted to **ACL 2026 Student Research Workshop (SRW)**.
