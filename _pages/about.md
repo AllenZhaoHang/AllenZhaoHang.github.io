@@ -28,6 +28,7 @@ My research interests include:
 
 # 🔥 News
 - *2026.12*: 🎉 One paper accepted to **AAAI 2027! See you in Montreal, Canada in Feb 2027!**
+- *2026.12* : 🎉 One paper accepted to **NeurIPS 2026 Workshop on Physical World Model!**
 - *2026.05*: 🎉 One paper accepted to **CAIS '26: Proceedings of the ACM Conference on AI and Agentic Systems**.
 - *2026.04*: 📝 Submitted a paper to the **2nd Workshop on Foundation Models Meet Embodied Agents @ CVPR 2026**.
 - *2026.04*: 🎉 One paper accepted to **ACL 2026 Student Research Workshop (SRW)**.
@@ -37,6 +38,20 @@ My research interests include:
 - *2025.05*: 🥉 **3rd Place**, MongoDB Agentic Memory Hackathon — [WebBrain](https://www.youtube.com/watch?v=jSwj0qmJix0).
 
 # 📝 Publications
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Physical World Model @ NeurIPS 2026</div><img src='images/neurips2026.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+**Geometric Confidence as an Uncertainty Oracle for World-Model Perception: When Does Monocular Depth Help Classical Stereo?**
+
+Vidhi Kulkarni, **Hang Zhao**, Tejas S Anand, Victor Murta, Jing Du
+
+[**Paper**](https://neurips.cc/virtual/2026/loc/atlanta/165845) \| [**Project Page**](#) \| [**OpenReview**](https://openreview.net/forum?id=hGw8Rzmi1c)
+<strong><span class='show_paper_citations' data='wzZnh2oAAAAJ:XXXXX'></span></strong>
+
+An empirical study showing that calibrated geometric confidence from classical stereo serves as a reliable, training-free uncertainty oracle for robot world-model perception.
+</div>
+</div>
 
 <div class='paper-box'>
 <div class='paper-box-image'>
